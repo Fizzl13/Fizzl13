@@ -6,7 +6,7 @@ AI agents are starting to pay for things on their own: an API call, a data feed,
 
 The services below run in production: agents pay for them per call over the open [x402](https://x402.org) standard on twelve networks, among them Base, Solana, the XRP Ledger, Algorand, Stellar and NEAR, plus CCD on Concordium.
 
-📄 [CV](https://cv.fizzl.eu) · 🌐 [fizzl.eu](https://fizzl.eu) · 💼 [LinkedIn](https://www.linkedin.com/in/fritszwager) · 💬 [ask my Digital Twin](https://fizzl.eu/#digital-twin) (an AI version of my CV)
+📄 [CV](https://cv.fizzl.eu) · 🌐 [fizzl.eu](https://fizzl.eu) · 💼 [LinkedIn](https://www.linkedin.com/in/fritszwager) · 𝕏 [@x402fizzl](https://x.com/x402fizzl) · 💬 [ask my Digital Twin](https://fizzl.eu/#digital-twin) (an AI version of my CV)
 
 ---
 
