@@ -4,18 +4,18 @@
 
 AI agents are starting to pay for things on their own: an API call, a data feed, a service from another agent. I build the checks that sit around those payments. Before paying, is the seller real and does it deliver? Before signing, is the transaction what it claims to be? And is the agent paying inside the limits its owner set?
 
-Everything below is live, and agents pay for it per call over the open [x402](https://x402.org) standard on twelve payment networks, among them Base, Solana, the XRP Ledger, Algorand, Stellar and NEAR, and in CCD on Concordium.
+The services below run in production: agents pay for them per call over the open [x402](https://x402.org) standard on twelve networks, among them Base, Solana, the XRP Ledger, Algorand, Stellar and NEAR, plus CCD on Concordium.
 
-📄 [CV](https://cv.fizzl.eu) · 🌐 [fizzl.eu](https://fizzl.eu) · 💼 [LinkedIn](https://www.linkedin.com/in/fritszwager) · 💬 [ask my Digital Twin](https://fizzl.eu/#digital-twin)
+📄 [CV](https://cv.fizzl.eu) · 🌐 [fizzl.eu](https://fizzl.eu) · 💼 [LinkedIn](https://www.linkedin.com/in/fritszwager) · 💬 [ask my Digital Twin](https://fizzl.eu/#digital-twin) (an AI version of my CV)
 
 ---
 
 ## 🆕 December 2026
 
-- **A Metaplex AI agent pays by itself on Solana mainnet.** Its owner signed spending limits once ($0.02 a payment, $0.10 a day, one seller). An executive signs payments only within those limits: two $0.001 payments went through, and a $0.05 purchase was refused. [Transaction](https://solana.fm/tx/4YhyXzqWxb9YX9uGHXbjvi6s9sYTCWP4mZjPWV6hV2ZcUCr2Ri9hEQ5P8SQP1t1nRsa4NrTUXBDKnnNksUv6payq) · [signing page](https://ichimoku-signal.fizzl.eu/metaplex-agent/executive)
-- **Spending limits on chain:** fizzl-limits, a Solana program that only signs inside the owner's policy (devnet). Agent OS reads the same policy. [Limits page](https://x402-doctor.fizzl.eu/limits)
-- **Agents paying in CCD on Concordium mainnet**, through my own facilitator, with a public delivery record per payment. [Concordium page](https://fizzl.eu/concordium/) · [delivery check](https://fizzl.eu/concordium/delivery/)
-- **Post-quantum payments:** an x402 payment from a Falcon-1024 account on Algorand testnet, and ML-DSA-65 signed receipts on x402 Doctor.
+- **A Metaplex AI agent pays by itself on Solana mainnet.** Its owner signed spending limits once ($0.02 a payment, $0.10 a day, one seller). A delegated signer (a Metaplex "executive") signs payments only within those limits: two $0.001 payments went through, and a $0.05 purchase was refused. [Transaction](https://solana.fm/tx/4YhyXzqWxb9YX9uGHXbjvi6s9sYTCWP4mZjPWV6hV2ZcUCr2Ri9hEQ5P8SQP1t1nRsa4NrTUXBDKnnNksUv6payq) · [signing page](https://ichimoku-signal.fizzl.eu/metaplex-agent/executive)
+- **Spending limits on chain:** fizzl-limits, a Solana program that only approves payments inside the owner's policy (devnet). Another team's agent framework, Agent OS, reads the same policy. [Limits page](https://x402-doctor.fizzl.eu/limits)
+- **Agents paying in CCD on Concordium mainnet**, through my own facilitator, with a public record of whether each paid call was delivered. [Concordium page](https://fizzl.eu/concordium/) · [delivery check](https://fizzl.eu/concordium/delivery/)
+- **Post-quantum experiments:** an x402 payment from a Falcon-1024 account on Algorand testnet, and ML-DSA-65 signed receipts on x402 Doctor.
 - Building in public in the **Colosseum Eternal** sprint (Solana), December 2026 to January 2027.
 
 ---
@@ -49,12 +49,13 @@ Version control and review on every change, automated tests and CI on every pull
 I build with Claude and Claude Code. I set the architecture and the safety rules, review every change, and decide what ships.
 
 **Stack:** `Node.js` `Express` `Solana` `x402` `MCP` `GitHub Actions` `Render` `Playwright` · `Python`
+
 **Payments:** `USDC` `Base` `Solana` `XRP Ledger` `Algorand` `Stellar` `NEAR` `Concordium` `EIP-712` `EIP-3009` `Permit2` `Metaplex Core`
 
 ---
 
 ## 🤝 Open to
 
-Freelance work on agent payments, x402 integrations and agent safety, and a role where I can build AI that works for real people (Amsterdam or remote). Before Fizzl I worked in customer success and sales, so I start from the problem the user actually has.
+Freelance work on agent payments, x402 integrations and agent safety, and a role where I can build AI that works for real people (Amsterdam or remote). Before Fizzl I worked in customer success and sales, so I start from the problem the user actually has. Earlier AI work with a human in control: [ReplyDesk](https://github.com/Fizzl13/replydesk) (draft replies that follow a company's policies), [Process Agent](https://github.com/Fizzl13/process-agent) (AI analyses a case, fixed rules decide) and [Digital Twin](https://github.com/Fizzl13/digital-twin).
 
 Dutch (native) · English (C1) · German (B2) · French (B1)
