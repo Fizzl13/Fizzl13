@@ -56,9 +56,9 @@ I build with Claude and Claude Code. I set the architecture and the safety rules
 
 ## 🤝 Work with Fizzl
 
-- **You sell to AI agents over x402:** the web check on [x402 Doctor](https://x402-doctor.fizzl.eu) is free and shows what is wrong and how to fix it. If you want it done for you, there is an [audit](https://fizzl.eu/audit/): €149, or €349 with the fixes included.
+- **You sell to AI agents over x402:** the web check on [x402 Doctor](https://x402-doctor.fizzl.eu) is free for one URL at a time and shows what is wrong, with a hint for each fix. If you want it done for you, there is an [audit](https://fizzl.eu/audit/): €149 for one API, or €349 with the fixes included.
 - **You build an agent, a wallet or a facilitator:** use the checks above, or tell me what is missing for your case.
 
-Mail: frits@fizzl.eu. Next to Fizzl I work part-time in customer success at Mediahuis, so I start from the problem the user actually has. Earlier AI work with a human in control: [ReplyDesk](https://github.com/Fizzl13/replydesk) (draft replies that follow a company's policies), [Process Agent](https://github.com/Fizzl13/process-agent) (AI analyses a case, fixed rules decide) and [Digital Twin](https://github.com/Fizzl13/digital-twin).
+Mail: frits@fizzl.eu. Alongside Fizzl I work part-time in customer success at Mediahuis, so I start from the problem the user actually has. Earlier AI work with a human in control: [ReplyDesk](https://github.com/Fizzl13/replydesk) (draft replies that follow a company's policies), [Process Agent](https://github.com/Fizzl13/process-agent) (AI analyses a case, fixed rules decide) and [Digital Twin](https://github.com/Fizzl13/digital-twin).
 
 Dutch (native) · English (C1) · German (B2) · French (B1)
