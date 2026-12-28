@@ -54,8 +54,11 @@ I build with Claude and Claude Code. I set the architecture and the safety rules
 
 ---
 
-## 🤝 Open to
+## 🤝 Work with Fizzl
 
-Freelance work on agent payments, x402 integrations and agent safety, and a role where I can build AI that works for real people (Amsterdam or remote). Before Fizzl I worked in customer success and sales, so I start from the problem the user actually has. Earlier AI work with a human in control: [ReplyDesk](https://github.com/Fizzl13/replydesk) (draft replies that follow a company's policies), [Process Agent](https://github.com/Fizzl13/process-agent) (AI analyses a case, fixed rules decide) and [Digital Twin](https://github.com/Fizzl13/digital-twin).
+- **You sell to AI agents over x402:** the web check on [x402 Doctor](https://x402-doctor.fizzl.eu) is free for one URL at a time and shows what is wrong, with a hint for each fix. If you want it done for you, there is an [audit](https://fizzl.eu/audit/): €149 for one API, or €349 with the fixes included.
+- **You build an agent, a wallet or a facilitator:** use the checks above, or tell me what is missing for your case.
+
+Mail: frits@fizzl.eu. Alongside Fizzl I work part-time in customer success at Mediahuis, so I start from the problem the user actually has. Earlier AI work with a human in control: [ReplyDesk](https://github.com/Fizzl13/replydesk) (draft replies that follow a company's policies), [Process Agent](https://github.com/Fizzl13/process-agent) (AI analyses a case, fixed rules decide) and [Digital Twin](https://github.com/Fizzl13/digital-twin).
 
 Dutch (native) · English (C1) · German (B2) · French (B1)
