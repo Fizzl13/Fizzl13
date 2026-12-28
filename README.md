@@ -27,7 +27,7 @@ The services below run in production: agents pay for them per call over the open
 | 🛡️ [presign-guard](https://presign-guard.fizzl.eu) | A green / orange / red verdict before an agent or wallet signs a transaction, approval or signature, with reason codes and a signed receipt. Also token verdicts and wallet approval audits. | from $0.01 |
 | 🩺 [x402 Doctor](https://x402-doctor.fizzl.eu) | Checks a paid API the way a paying agent would, with a fix for every problem. A $0.001 preflight tells an agent go / caution / no_go before it pays. Also runs a public [x402 facilitator](https://x402-doctor.fizzl.eu/facilitator). | free on the web · from $0.001 |
 | 🛒 [Fizzl Buy](https://buy.fizzl.eu) | An agent says what it needs; Fizzl Buy picks a paid API, fills in the call, buys it and checks the answer. | free pick · $0.02 |
-| 🎓 [Agent Safety exam](https://exam.fizzl.eu) | 23 simulated sellers, most of them cheating, that test whether an AI agent can be trusted with a wallet. | first exam free · $0.10 |
+| 🎓 [Agent Safety exam](https://exam.fizzl.eu) | 28 simulated sellers, most of them cheating, that test whether an AI agent can be trusted with a wallet. | first exam free · $0.10 |
 | 👛 [Agent Wallet](https://wallet.fizzl.eu) | A wallet for AI agents with spending limits and owner approvals on your phone, and a connector for ChatGPT, Claude and Grok. | free for one agent · Pro $5/month |
 | ☁️ [Ichimoku Signal](https://ichimoku-signal.fizzl.eu) | Ichimoku Cloud signals and a ranked scan of 148 coins, with a [public test](https://ichimoku-signal.fizzl.eu/rank-test) of its own ranking. | from $0.02 |
 
